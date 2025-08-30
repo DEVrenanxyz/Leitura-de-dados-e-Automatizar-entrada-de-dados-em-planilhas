@@ -1,0 +1,4 @@
+fornecedor,decriçao,valor,data de vencimento,status
+lojax,papel,20.00,2025,pendente
+lojay,lapis,5.99,2026,pago
+lojaz,caneta,1.99,2025,pendente
